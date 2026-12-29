@@ -1,0 +1,55 @@
+{
+  "scope": {
+    "schema": "handoff-v1",
+    "task": "capacity",
+    "editor": "builder",
+    "approved": true,
+    "before_sha256": "6c819dbd813f63eb0201a2e2f99ccda4e193e1900d1a0a97ffd51adb6be341c2",
+    "required_checks": [
+      "boundary",
+      "regression"
+    ]
+  },
+  "journal": {
+    "executed": true,
+    "before": {
+      "limits.py": "def fits(size):\r\n    return size < 4\r\n"
+    },
+    "after": {
+      "limits.py": "def fits(size):\r\n    return size <= 8\r\n"
+    },
+    "edits": [
+      {
+        "path": "limits.py",
+        "old": "size < 4",
+        "new": "size <= 4"
+      },
+      {
+        "path": "limits.py",
+        "old": "size <= 4",
+        "new": "size <= 8"
+      }
+    ]
+  },
+  "evidence": {
+    "scope_sha256": "f4a54f7c428ede1d611f9d56ea904f6c6e1e059672cb9893cf46fff181c7a84e",
+    "journal_sha256": "184c79de469f3ab6e76aa5e6fabfeba19209419b93873e0073599d6631476fa8",
+    "after_sha256": "56b4f3ab0f64934c249b0577ad8803b45e48e909cc25983e83462ef241e61c70",
+    "reviewer": "inspector",
+    "reviewed": true,
+    "checks": {
+      "boundary": {
+        "complete": true,
+        "exit": 0,
+        "passed": 2,
+        "total": 2
+      },
+      "regression": {
+        "complete": true,
+        "exit": 0,
+        "passed": 3,
+        "total": 3
+      }
+    }
+  }
+}

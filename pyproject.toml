@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "verified-handoff"
+version = "1.0.0"
+description = "Replay ordered edits and reconcile independent check results against pinned inputs."
+requires-python = ">=3.10"
+readme = "README.md"
+dependencies = []
+
+[project.scripts]
+verified-handoff = "verified_handoff.__main__:main"
+
+[tool.setuptools]
+packages = ["verified_handoff"]
