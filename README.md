@@ -4,6 +4,18 @@
 
 [Quick start](#quick-start) · [Verify a packet](#verify-a-packet) · [Prepare records](#prepare-your-records) · [Python](#python-example) · [Limits](#trust-and-limits)
 
+## Does the approval cover this exact version?
+
+An editor increases a limit from 4 to 8. A reviewer checks the version with 8. Someone then sends a version with 12 and the earlier review attached. When the file and the recorded edits disagree, the handoff fails instead of inheriting the earlier approval.
+
+- **Review AI edits** — Replay each proposed replacement against the starting text. Find edits that were left out of a polished summary.
+- **Hand work to another shift** — Send the approved scope and independent review records with the change packet. A teammate can check the final text without reconstructing the entire conversation.
+
+> [!TIP]
+> Run `python -B -m verified_handoff demo`. Follow the two edits in [the example packet](examples/packet.json) and compare them with the single final change.
+
+The tool checks records you supply. It cannot prove that a reviewer ran the tests or that their identity is genuine.
+
 ## Quick start
 
 Run this offline demo from the checkout with **Python 3.10+**. No runtime dependencies are required.
