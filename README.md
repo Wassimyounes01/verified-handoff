@@ -16,6 +16,18 @@ An editor increases a limit from 4 to 8. A reviewer checks the version with 8. S
 
 The tool checks records you supply. It cannot prove that a reviewer ran the tests or that their identity is genuine.
 
+## Find a missing accessibility check in a release handoff
+
+A chat summary says “all tests passed.” The author may mean that all tests they ran passed, even if the release brief required an additional check.
+
+**Worked example** — Require both `layout` and `keyboard` checks for a navigation edit. Prepare a test packet in which the reviewer reports four passing layout tests and omits keyboard results. Even with matching edits and trusted record fingerprints, verification should stop. Run the missing checks, obtain fresh review evidence and verify the complete packet again.
+
+**What you gain** — The recipient can compare the required check names and totals without rereading the conversation. A missing suite has a clear owner and next step.
+
+**When to keep it simple** — For a small personal edit, use your test runner directly. This check relies on trustworthy supplied evidence.
+
+[Compare related tools](../../../genesis-suite/blob/codex/initial-release/TOOLS.md) · [Test against your current workflow](../../../genesis-suite/blob/codex/initial-release/WORKFLOWS.md)
+
 ## Quick start
 
 Run this offline demo from the checkout with **Python 3.10+**. No runtime dependencies are required.
